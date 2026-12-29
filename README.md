@@ -20,9 +20,6 @@ This repository is my professional portfolio, organised by specialisation.
 
 ## 🧭 About me
 
-- 18+ years in technical writing across software and enterprise products
-- Background in journalism and education
-- Specialised in UX writing, in-app help, and video-based documentation
-- Open to full-time, freelance, and consulting engagements
+{% include about.md %}
 
 📧 chandna.mitra@outlook.com · [LinkedIn](https://www.linkedin.com/in/chandna-m-b7316974/)
