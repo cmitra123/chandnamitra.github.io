@@ -1,5 +1,5 @@
-# Technical Writing Portfolio
-**Lead Technical Writer | 18+ Years of Experience**
+# Technical Writing & UX Content Portfolio
+**Information Architect | 18+ Years of Experience**
 
 I create documentation – from complex help systems to the smallest label on a UI – which helps users succeed. 
 
