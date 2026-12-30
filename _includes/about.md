@@ -1,6 +1,6 @@
 # Hi, I'm Chandna Mitra 👋
 
-**Senior Technical Writer | 18+ Years of Experience | Open to New Opportunities**
+**Information Architect | 18+ Years of Experience | Open to New Opportunities and Freelance Work**
 
 ---
 
