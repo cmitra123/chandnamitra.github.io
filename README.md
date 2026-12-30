@@ -7,6 +7,11 @@ This repository is my professional portfolio, organised by specialisation.
 
 ---
 
+## 🧭 About me
+
+{% include about.md %}
+---
+
 ## 📂 Portfolio sections
 
 | Section | What's inside |
@@ -17,9 +22,5 @@ This repository is my professional portfolio, organised by specialisation.
 | [Style Guide Excerpts](./style-guide/) | In-house style guidelines, terminology standards, and editorial rules |
 
 ---
-
-## 🧭 About me
-
-{% include about.md %}
 
 📧 chandna.mitra@outlook.com · [LinkedIn](https://www.linkedin.com/in/chandna-m-b7316974/)
