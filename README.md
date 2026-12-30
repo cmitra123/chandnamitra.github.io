@@ -17,6 +17,7 @@ This repository is my professional portfolio, organised by specialisation.
 | Section | What's inside |
 |---|---|
 | [User Help & Online Documentation](./user-help/) | Online, inline, and context-sensitive help samples |
+| [API Documentation](./dev-help/) | Online, inline, and context-sensitive help samples |
 | [UX Writing](./ux-writing/) | Labels, tooltips, error messages, success messages, field names, navigational text |
 | [Video Tutorial Scripts](./video-scripts/) | Scripts and storyboards for instructional and product walkthrough videos |
 | [Style Guide Excerpts](./style-guide/) | In-house style guidelines, terminology standards, and editorial rules |
